@@ -1,0 +1,147 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.app-header {
+  background: linear-gradient(135deg, #1a1a3e 0%, #16213e 100%);
+  border-bottom: 2px solid #e94560;
+  padding: 1.2rem 0;
+}
+.header-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.logo-icon {
+  font-size: 2.5rem;
+}
+.logo h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: -0.5px;
+}
+.tagline {
+  font-size: 0.8rem;
+  color: #a0a0c0;
+  margin-top: 2px;
+}
+
+/* Main */
+.app-main {
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 2rem 1.5rem;
+  flex: 1;
+}
+
+/* Status bar */
+.status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 1rem 0;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #2a2a4e;
+}
+.status-text {
+  font-size: 0.82rem;
+  color: #888;
+}
+.refresh-btn {
+  background: transparent;
+  border: 1px solid #4a4a6e;
+  color: #a0a0c0;
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: all 0.2s;
+}
+.refresh-btn:hover:not(:disabled) {
+  border-color: #e94560;
+  color: #e94560;
+}
+.refresh-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* No departures */
+.no-departures {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #888;
+}
+.no-dep-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+.hint {
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  color: #666;
+}
+
+/* Welcome */
+.welcome {
+  display: flex;
+  justify-content: center;
+  margin-top: 3rem;
+}
+.welcome-card {
+  background: #1a1a3e;
+  border: 1px solid #2a2a5e;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  max-width: 480px;
+  width: 100%;
+}
+.welcome-card h2 {
+  color: #fff;
+  margin-bottom: 0.75rem;
+}
+.welcome-card p {
+  color: #a0a0c0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.examples {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 1.2rem;
+}
+.example-chip {
+  background: #0f0f23;
+  border: 1px solid #4a4a6e;
+  color: #a0c0ff;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+.example-chip:hover {
+  border-color: #e94560;
+  color: #e94560;
+}
+
+/* Stations list */
+.stations-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}

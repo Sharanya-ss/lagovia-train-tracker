@@ -1,0 +1,103 @@
+.station-card {
+  background: #1a1a3e;
+  border: 1px solid #2a2a5e;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.station-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  background: #16163a;
+  border-bottom: 1px solid #2a2a5e;
+}
+.station-name {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.station-icon { font-size: 1rem; }
+.station-name h2 {
+  font-size: 1.1rem;
+  color: #fff;
+  font-weight: 600;
+}
+.departure-count {
+  font-size: 0.78rem;
+  color: #888;
+  background: #0f0f23;
+  padding: 0.2rem 0.7rem;
+  border-radius: 20px;
+  border: 1px solid #2a2a5e;
+}
+.departures-table-wrapper {
+  overflow-x: auto;
+}
+.departures-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.departures-table th {
+  text-align: left;
+  padding: 0.6rem 1rem;
+  color: #666;
+  font-weight: 500;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #2a2a5e;
+}
+.departures-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #1e1e42;
+  color: #d0d0e8;
+  vertical-align: middle;
+}
+.departures-table tr:last-child td { border-bottom: none; }
+.departures-table tr:hover td { background: rgba(255,255,255,0.02); }
+.row-canceled td { opacity: 0.55; }
+
+.train-badge {
+  background: #0f0f23;
+  border: 1px solid #3a3a6e;
+  color: #a0c0ff;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  font-family: monospace;
+  font-weight: 600;
+}
+.cell-dest { font-weight: 500; color: #e0e0ff; }
+.cell-time {
+  font-family: monospace;
+  font-size: 1rem;
+  color: #c0c0ff;
+  font-weight: 600;
+}
+.platform-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #1e2a4e;
+  border: 1px solid #3a4a7e;
+  color: #80a0ff;
+  width: 32px;
+  height: 28px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+.delay-badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.delay-ok       { background: #0a2a0a; color: #40c040; border: 1px solid #206020; }
+.delay-minor    { background: #2a2000; color: #e0c030; border: 1px solid #605010; }
+.delay-moderate { background: #2a1400; color: #e07030; border: 1px solid #804010; }
+.delay-severe   { background: #2a0a0a; color: #e03030; border: 1px solid #801010; }
+.delay-canceled { background: #200020; color: #c040c0; border: 1px solid #601060; }
